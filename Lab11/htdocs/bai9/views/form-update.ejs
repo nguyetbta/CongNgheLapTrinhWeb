@@ -1,0 +1,10 @@
+<h1>Cập nhật user</h1>
+<form action="/update" method="post">
+  ID: <input type="text" name="id" value="<%= user._id %>" readonly>
+  <br>
+  nhập tên: <input type="text" name="name" value="<%= user.name %>">
+  <br><br>
+  nhập tuổi: <input type="text" name="age" value="<%= user.age %>">
+  <br><br>
+  <button type="submit">Cập nhật người dùng</button>
+</form>
